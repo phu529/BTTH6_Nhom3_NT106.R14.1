@@ -23,7 +23,7 @@ namespace KhoHang.Client.Core
             _engine.OnConnectionStatusChanged += s => OnNetworkStatusChanged?.Invoke(s);
             _engine.OnPendingQueueChanged += c => OnPendingQueueChanged?.Invoke(c);
             _engine.OnLocalDataUpdated += () => OnInventoryReloadNeeded?.Invoke();
-            _engine.OnConflictReceived += m => OnConflictReceived?.Invoke(m);
+            _engine.OnConflictReceived += m => OnConflictDetected?.Invoke(m);
         }
 
         public void Start() => _engine.Start();
