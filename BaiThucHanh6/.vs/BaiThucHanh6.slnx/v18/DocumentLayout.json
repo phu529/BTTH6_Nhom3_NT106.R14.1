@@ -1,0 +1,343 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\LTMCB\\6\\BaiThucHanh6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75B1DB95-251B-3735-5934-880095927282}|KhoHang.csproj|d:\\ltmcb\\6\\baithuchanh6\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75B1DB95-251B-3735-5934-880095927282}|KhoHang.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75B1DB95-251B-3735-5934-880095927282}|KhoHang.csproj|D:\\LTMCB\\6\\BaiThucHanh6\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{75B1DB95-251B-3735-5934-880095927282}|KhoHang.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\dtos\\conflictinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\dtos\\renameproductevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\dtos\\fullsync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\dtos\\syncbroadcast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\dtos\\stockdeltaevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\protocol\\jsonconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\protocol\\messagetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\protocol\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\responses\\fullsyncresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\requests\\fullsyncrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\requests\\resolveconflictrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\responses\\conflictresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\responses\\renameproductresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\requests\\renameproductrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\responses\\stockdeltaresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\requests\\stockdeltarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConflictInfo.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\ConflictInfo.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\DTOs\\ConflictInfo.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\ConflictInfo.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\DTOs\\ConflictInfo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T07:13:04.575Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RenameProductEvent.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\RenameProductEvent.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\DTOs\\RenameProductEvent.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\RenameProductEvent.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\DTOs\\RenameProductEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T07:12:03.036Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FullSync.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\FullSync.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\DTOs\\FullSync.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\FullSync.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\DTOs\\FullSync.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T07:11:08.831Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SyncBroadcast.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\SyncBroadcast.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\DTOs\\SyncBroadcast.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\SyncBroadcast.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\DTOs\\SyncBroadcast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T07:10:21.139Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\DTOs\\ProductDto.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\DTOs\\ProductDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T07:07:51.079Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StockDeltaEvent.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\StockDeltaEvent.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\DTOs\\StockDeltaEvent.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\StockDeltaEvent.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\DTOs\\StockDeltaEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T07:09:26.108Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "JsonConfig.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\Protocol\\JsonConfig.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\Protocol\\JsonConfig.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\Protocol\\JsonConfig.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\Protocol\\JsonConfig.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAADwvysAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T07:01:32.021Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MessageType.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\Protocol\\MessageType.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\Protocol\\MessageType.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\Protocol\\MessageType.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\Protocol\\MessageType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T06:55:20.081Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Message.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\Protocol\\Message.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\Protocol\\Message.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\Protocol\\Message.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\Protocol\\Message.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T06:55:10.751Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FullSyncResponse.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\Responses\\FullSyncResponse.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\Responses\\FullSyncResponse.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\Responses\\FullSyncResponse.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\Responses\\FullSyncResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T06:55:52.084Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FullSyncRequest.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\Requests\\FullSyncRequest.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\Requests\\FullSyncRequest.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\Requests\\FullSyncRequest.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\Requests\\FullSyncRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T06:55:42.447Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Message.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\Models\\Message.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\Models\\Message.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\Models\\Message.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\Models\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T06:54:29.076Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ResolveConflictRequest.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\Requests\\ResolveConflictRequest.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\Requests\\ResolveConflictRequest.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\Requests\\ResolveConflictRequest.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\Requests\\ResolveConflictRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T06:41:17.851Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ConflictResponse.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\Responses\\ConflictResponse.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\Responses\\ConflictResponse.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\Responses\\ConflictResponse.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\Responses\\ConflictResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T06:42:00.669Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RenameProductResponse.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\Responses\\RenameProductResponse.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\Responses\\RenameProductResponse.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\Responses\\RenameProductResponse.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\Responses\\RenameProductResponse.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T06:41:45.455Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RenameProductRequest.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\Requests\\RenameProductRequest.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\Requests\\RenameProductRequest.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\Requests\\RenameProductRequest.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\Requests\\RenameProductRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T06:40:58.324Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "StockDeltaResponse.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\Responses\\StockDeltaResponse.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\Responses\\StockDeltaResponse.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\Responses\\StockDeltaResponse.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\Responses\\StockDeltaResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T06:41:32.329Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "StockDeltaRequest.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\Requests\\StockDeltaRequest.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\Requests\\StockDeltaRequest.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\Requests\\StockDeltaRequest.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\Requests\\StockDeltaRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T06:40:38.202Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\LTMCB\\6\\BaiThucHanh6\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\LTMCB\\6\\BaiThucHanh6\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T06:09:12.571Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\LTMCB\\6\\BaiThucHanh6\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\LTMCB\\BaiThucHanh6\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\BaiThucHanh6\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T06:08:50.575Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../../KhoHang.Shared/KhoHang.Shared.csproj" />
+  <Project Path="KhoHang.csproj" />
+</Solution>
