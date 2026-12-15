@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KhoHang")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+48910647bdcaeb0dd7a7d2ab23d16aa5dc5be7c0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c02883864e482d8c383137716c1f11385d4d5e87")]
 [assembly: System.Reflection.AssemblyProductAttribute("KhoHang")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KhoHang")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

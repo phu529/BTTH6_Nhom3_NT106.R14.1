@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="../../KhoHang.Shared/KhoHang.Shared.csproj" />
+  <Project Path="../KhoHang.Test/KhoHang.Test.csproj" Id="4aaf11d7-e0db-4e85-b86b-4a8f18162330" />
   <Project Path="KhoHang.csproj" />
 </Solution>

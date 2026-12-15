@@ -3,6 +3,24 @@
   "WorkspaceRootPath": "D:\\LTMCB\\6\\BaiThucHanh6\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{4AAF11D7-E0DB-4E85-B86B-4A8F18162330}|..\\KhoHang.Test\\KhoHang.Test.csproj|d:\\ltmcb\\6\\khohang.test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\logic\\conflictdetectionlogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\logic\\renameproductlogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AAF11D7-E0DB-4E85-B86B-4A8F18162330}|..\\KhoHang.Test\\KhoHang.Test.csproj|d:\\ltmcb\\6\\khohang.test\\khohang.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\logic\\stockdeltalogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\dtos\\stockdeltaevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\dtos\\resolveconflictevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -35,9 +53,6 @@
       "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\dtos\\syncbroadcast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\dtos\\stockdeltaevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{6CAF5215-1EA0-BEE3-F841-4ED992962F32}|..\\..\\KhoHang.Shared\\KhoHang.Shared.csproj|d:\\ltmcb\\khohang.shared\\protocol\\jsonconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -54,11 +69,81 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConflictDetectionLogic.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\Logic\\ConflictDetectionLogic.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\Logic\\ConflictDetectionLogic.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\Logic\\ConflictDetectionLogic.cs*",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\Logic\\ConflictDetectionLogic.cs*",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T07:52:40.375Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "RenameProductLogic.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\Logic\\RenameProductLogic.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\Logic\\RenameProductLogic.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\Logic\\RenameProductLogic.cs*",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\Logic\\RenameProductLogic.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T07:50:22.184Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KhoHang.Test",
+              "DocumentMoniker": "D:\\LTMCB\\6\\KhoHang.Test\\KhoHang.Test.csproj",
+              "RelativeDocumentMoniker": "..\\KhoHang.Test\\KhoHang.Test.csproj",
+              "ToolTip": "D:\\LTMCB\\6\\KhoHang.Test\\KhoHang.Test.csproj",
+              "RelativeToolTip": "..\\KhoHang.Test\\KhoHang.Test.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-15T07:49:01.851Z",
+              "EditorCaption": "",
+              "OwnerCaption": "KhoHang.Test"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\LTMCB\\6\\KhoHang.Test\\Program.cs",
+              "RelativeDocumentMoniker": "..\\KhoHang.Test\\Program.cs",
+              "ToolTip": "D:\\LTMCB\\6\\KhoHang.Test\\Program.cs",
+              "RelativeToolTip": "..\\KhoHang.Test\\Program.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAwwFUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T07:42:27.003Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StockDeltaLogic.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\Logic\\StockDeltaLogic.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\Logic\\StockDeltaLogic.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\Logic\\StockDeltaLogic.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\Logic\\StockDeltaLogic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T07:47:58.802Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "ConflictLogDto.cs",
               "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\ConflictLogDto.cs",
               "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\DTOs\\ConflictLogDto.cs",
@@ -72,21 +157,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "OperationAck.cs",
-              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\OperationAck.cs",
-              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\DTOs\\OperationAck.cs",
-              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\OperationAck.cs",
-              "RelativeToolTip": "..\\..\\KhoHang.Shared\\DTOs\\OperationAck.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T07:36:41.545Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "ResolveConflictEvent.cs",
               "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\ResolveConflictEvent.cs",
               "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\DTOs\\ResolveConflictEvent.cs",
@@ -100,7 +171,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 7,
               "Title": "ConflictInfo.cs",
               "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\ConflictInfo.cs",
               "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\DTOs\\ConflictInfo.cs",
@@ -114,7 +185,35 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
+              "Title": "StockDeltaEvent.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\StockDeltaEvent.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\DTOs\\StockDeltaEvent.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\StockDeltaEvent.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\DTOs\\StockDeltaEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T07:09:26.108Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OperationAck.cs",
+              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\OperationAck.cs",
+              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\DTOs\\OperationAck.cs",
+              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\OperationAck.cs",
+              "RelativeToolTip": "..\\..\\KhoHang.Shared\\DTOs\\OperationAck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T07:36:41.545Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "RenameProductEvent.cs",
               "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\RenameProductEvent.cs",
               "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\DTOs\\RenameProductEvent.cs",
@@ -128,7 +227,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 14,
               "Title": "FullSync.cs",
               "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\FullSync.cs",
               "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\DTOs\\FullSync.cs",
@@ -141,7 +240,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 15,
               "Title": "SyncBroadcast.cs",
               "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\SyncBroadcast.cs",
               "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\DTOs\\SyncBroadcast.cs",
@@ -154,7 +253,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 11,
               "Title": "ProductDto.cs",
               "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\ProductDto.cs",
               "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\DTOs\\ProductDto.cs",
@@ -168,20 +267,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "StockDeltaEvent.cs",
-              "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\StockDeltaEvent.cs",
-              "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\DTOs\\StockDeltaEvent.cs",
-              "ToolTip": "D:\\LTMCB\\KhoHang.Shared\\DTOs\\StockDeltaEvent.cs",
-              "RelativeToolTip": "..\\..\\KhoHang.Shared\\DTOs\\StockDeltaEvent.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T07:09:26.108Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 16,
               "Title": "JsonConfig.cs",
               "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\Protocol\\JsonConfig.cs",
               "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\Protocol\\JsonConfig.cs",
@@ -194,7 +280,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 17,
               "Title": "MessageType.cs",
               "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\Protocol\\MessageType.cs",
               "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\Protocol\\MessageType.cs",
@@ -207,7 +293,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 18,
               "Title": "Message.cs",
               "DocumentMoniker": "D:\\LTMCB\\KhoHang.Shared\\Protocol\\Message.cs",
               "RelativeDocumentMoniker": "..\\..\\KhoHang.Shared\\Protocol\\Message.cs",
@@ -220,7 +306,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 12,
               "Title": "Form1.cs",
               "DocumentMoniker": "D:\\LTMCB\\6\\BaiThucHanh6\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
@@ -234,14 +320,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 13,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "D:\\LTMCB\\6\\BaiThucHanh6\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "D:\\LTMCB\\BaiThucHanh6\\Form1.cs [Design]",
-              "RelativeToolTip": "..\\..\\BaiThucHanh6\\Form1.cs [Design]",
+              "ToolTip": "D:\\LTMCB\\6\\BaiThucHanh6\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-15T06:08:50.575Z",
+              "EditorCaption": " [Design]",
               "OwnerCaption": "%2"
             }
           ]
